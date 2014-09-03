@@ -30,7 +30,7 @@
 <tr><td>0xD6</td><td>Lbl </td></tr>
 <tr><td>0xD7</td><td>Goto </td></tr>
 <tr><td>0xD8</td><td>Pause </td></tr>
-<tr><td>0xDA</td><td>Disp </td></tr>
+<tr><td>0xDE</td><td>Disp </td></tr>
 <tr><td>0xE0</td><td>Output(</td></tr>
 <tr><td>0xE1</td><td>ClrHome</td></tr>
 <tr><td>0x6223</td><td>z</td></tr>
