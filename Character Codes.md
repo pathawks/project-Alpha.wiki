@@ -228,7 +228,7 @@
 			<p>:
 		</p></td>
 		<td>
-			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#note1"><i>note</i></a>
+			<p><i>hard return</i></a>
 		</p></td>
 	</tr>
 	<tr>
