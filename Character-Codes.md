@@ -1,13 +1,11 @@
 <table border="1" cellspacing="0" width="100%">
 	<tbody><tr>
 		<th>Tokens</th>
-		<th colspan="17">Least Significant Digit</th>
+		<th>Least Significant Digit</th>
 	</tr>
 	<tr>
-		<th rowspan="17">Most<br>
-			<br>
-			Significant<br>
-			<br>
+		<th>Most<br />
+			Significant<br />
 			Digit</th>
 		<th>&nbsp;</th>
 		<th>0</th>
@@ -29,7 +27,7 @@
 	</tr>
 	<tr>
 		<th>0</th>
-		<td bgcolor="#000000">
+		<td style="background:#000000">
 			<p>&nbsp;
 		</p></td>
 		<td>
@@ -149,9 +147,7 @@
 		<td>
 			<p>nDeriv(
 		</p></td>
-		<td bgcolor="#000000">
-			<p>&nbsp;
-		</p></td>
+		<td style="background:#000000">&nbsp;</td>
 		<td>
 			<p>fMin(
 		</p></td>
@@ -320,13 +316,13 @@
 		<td>
 			<p>𝜽
 		</p></td>
-		<td bgcolor="#FFCCCC">
+		<td style="background:#FFCCCC">
 			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
 		</p></td>
-		<td bgcolor="#FFCCCC">
+		<td style="background:#FFCCCC">
 			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
 		</p></td>
-		<td bgcolor="#FFCCCC">
+		<td style="background:#FFCCCC">
 			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
 		</p></td>
 		<td>
@@ -335,16 +331,16 @@
 	</tr>
 	<tr>
 		<th>6</th>
-		<td bgcolor="#FFCCCC">
+		<td style="background:#FFCCCC">
 			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
 		</p></td>
-		<td bgcolor="#FFCCCC">
+		<td style="background:#FFCCCC">
 			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
 		</p></td>
-		<td bgcolor="#FFCCCC">
+		<td style="background:#FFCCCC">
 			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
 		</p></td>
-		<td bgcolor="#FFCCCC">
+		<td style="background:#FFCCCC">
 			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
 		</p></td>
 		<td>
@@ -428,7 +424,7 @@
 		<td>
 			<p>DependAsk
 		</p></td>
-		<td bgcolor="#FF9999">
+		<td style="background:#FF9999">
 			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#7e"><i>more</i></a>
 		</p></td>
 		<td>
@@ -569,7 +565,7 @@
 		<td>
 			<p>DrawF_
 		</p></td>
-		<td bgcolor="#FFCCCC">
+		<td style="background:#FFCCCC">
 			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
 		</p></td>
 		<td>
@@ -623,7 +619,7 @@
 		<td>
 			<p>fPart(
 		</p></td>
-		<td bgcolor="#FF9999">
+		<td style="background:#FF9999">
 			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#bb"><i>more</i></a>
 		</p></td>
 		<td>
@@ -788,7 +784,7 @@
 		<td>
 			<p>Plot3(
 		</p></td>
-		<td bgcolor="#000000">
+		<td style="background:#000000">
 			<p>&nbsp;
 		</p></td>
 	</tr>
