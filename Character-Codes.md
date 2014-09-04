@@ -1,11 +1,11 @@
 <table border="1" cellspacing="0" width="100%">
 	<tbody><tr>
 		<th>Tokens</th>
-		<th>Least Significant Digit</th>
+		<th colspan="17">Least Significant Digit</th>
 	</tr>
 	<tr>
-		<th>Most<br />
-			Significant<br />
+		<th rowspan="17">Most<br>
+			Significant<br>
 			Digit</th>
 		<th>&nbsp;</th>
 		<th>0</th>
@@ -147,7 +147,9 @@
 		<td>
 			<p>nDeriv(
 		</p></td>
-		<td style="background:#000000">&nbsp;</td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
 		<td>
 			<p>fMin(
 		</p></td>
