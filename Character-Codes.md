@@ -147,9 +147,7 @@
 		<td>
 			<p>nDeriv(
 		</p></td>
-		<td style="background:#000000">
-			<p>&nbsp;
-		</p></td>
+		<td style="background:#000000">&nbsp;</td>
 		<td>
 			<p>fMin(
 		</p></td>
@@ -319,13 +317,13 @@
 			<p>𝜽
 		</p></td>
 		<td style="background:#FFCCCC">
-			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
+			<p><a href="#sysvar"><i>more</i></a>
 		</p></td>
 		<td style="background:#FFCCCC">
-			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
+			<p><a href="#sysvar"><i>more</i></a>
 		</p></td>
 		<td style="background:#FFCCCC">
-			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
+			<p><a href="#sysvar"><i>more</i></a>
 		</p></td>
 		<td>
 			<p>prgm
@@ -334,16 +332,16 @@
 	<tr>
 		<th>6</th>
 		<td style="background:#FFCCCC">
-			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
+			<p><a href="#sysvar"><i>more</i></a>
 		</p></td>
 		<td style="background:#FFCCCC">
-			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
+			<p><a href="#sysvar"><i>more</i></a>
 		</p></td>
 		<td style="background:#FFCCCC">
-			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
+			<p><a href="#sysvar"><i>more</i></a>
 		</p></td>
 		<td style="background:#FFCCCC">
-			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
+			<p><a href="#sysvar"><i>more</i></a>
 		</p></td>
 		<td>
 			<p>Radian
@@ -568,7 +566,7 @@
 			<p>DrawF_
 		</p></td>
 		<td style="background:#FFCCCC">
-			<p><a href="http://merthsoft.com/linkguide/ti83+/tokens.html#sysvar"><i>more</i></a>
+			<p><a href="#sysvar"><i>more</i></a>
 		</p></td>
 		<td>
 			<p>rand
@@ -839,6 +837,1889 @@
 		</p></td>
 		<td>
 			<p>LinReg(ax+b)_
+		</p></td>
+	</tr>
+</tbody></table>
+
+<a name="sysvar"></a>
+<table border="1" cellspacing="0" width="100%">
+	<tbody><tr>
+		<th style="background:#ffcccc">System&nbsp;Variables</th>
+		<th colspan="9" style="background:#ffcccc">First Byte</th>
+	</tr>
+	<tr>
+		<th rowspan="70" style="background:#ffcccc">Second Byte</th>
+		<th style="background:#dddddd">&nbsp;</th>
+		<th style="background:#dddddd">5C</th>
+		<th style="background:#dddddd">5D</th>
+		<th style="background:#dddddd">5E</th>
+		<th style="background:#dddddd">60</th>
+		<th style="background:#dddddd">61</th>
+		<th style="background:#dddddd">62</th>
+		<th style="background:#dddddd">63</th>
+		<th style="background:#dddddd">AA</th>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">00</th>
+		<td>
+			<p>[A]
+		</p></td>
+		<td>
+			<p>L<font size="1">1</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Pic1
+		</p></td>
+		<td>
+			<p>GDB1
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>ZXscl
+		</p></td>
+		<td>
+			<p>Str1
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">01</th>
+		<td>
+			<p>[B]
+		</p></td>
+		<td>
+			<p>L<font size="1">2</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Pic2
+		</p></td>
+		<td>
+			<p>GDB2
+		</p></td>
+		<td>
+			<p>RegEq
+		</p></td>
+		<td>
+			<p>ZYscl
+		</p></td>
+		<td>
+			<p>Str2
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">02</th>
+		<td>
+			<p>[C]
+		</p></td>
+		<td>
+			<p>L<font size="1">3</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Pic3
+		</p></td>
+		<td>
+			<p>GDB3
+		</p></td>
+		<td>
+			<p>n
+		</p></td>
+		<td>
+			<p>Xscl&nbsp;
+		</p></td>
+		<td>
+			<p>Str3
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">03</th>
+		<td>
+			<p>[D]
+		</p></td>
+		<td>
+			<p>L<font size="1">4</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Pic4
+		</p></td>
+		<td>
+			<p>GDB4
+		</p></td>
+		<td>
+			<p>x&#772;
+		</p></td>
+		<td>
+			<p>Yscl
+		</p></td>
+		<td>
+			<p>Str4
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">04</th>
+		<td>
+			<p>[E]
+		</p></td>
+		<td>
+			<p>L<font size="1">5</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Pic5
+		</p></td>
+		<td>
+			<p>GDB5
+		</p></td>
+		<td>
+			<p>∑x
+		</p></td>
+		<td>
+			<p>U&#x1D45B;Start
+		</p></td>
+		<td>
+			<p>Str5
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">05</th>
+		<td>
+			<p>[F]
+		</p></td>
+		<td>
+			<p>L<font size="1">6</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Pic6
+		</p></td>
+		<td>
+			<p>GDB6
+		</p></td>
+		<td>
+			<p>∑x<font size="1"><sup>2</sup></font>
+		</p></td>
+		<td>
+			<p>V&#x1D45B;Start
+		</p></td>
+		<td>
+			<p>Str6
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">06</th>
+		<td>
+			<p>[G]
+		</p></td>
+		<td>
+			<p>L<font size="1">7</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Pic7
+		</p></td>
+		<td>
+			<p>GDB7
+		</p></td>
+		<td>
+			<p>Sx
+		</p></td>
+		<td>
+			<p>U&#x1D45B;-<font size="1">1</font>
+		</p></td>
+		<td>
+			<p>Str7
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">07</th>
+		<td>
+			<p>[H]
+		</p></td>
+		<td>
+			<p>L<font size="1">8</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Pic8
+		</p></td>
+		<td>
+			<p>GDB8
+		</p></td>
+		<td>
+			<p>&sigma;x
+		</p></td>
+		<td>
+			<p>V&#x1D45B;-<font size="1">1</font>
+		</p></td>
+		<td>
+			<p>Str8
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">08</th>
+		<td>
+			<p>[I]
+		</p></td>
+		<td>
+			<p>L<font size="1">9</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Pic9
+		</p></td>
+		<td>
+			<p>GDB9
+		</p></td>
+		<td>
+			<p>minX
+		</p></td>
+		<td>
+			<p>ZU&#x1D45B;Start
+		</p></td>
+		<td>
+			<p>Str9
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">09</th>
+		<td>
+			<p>[J]
+		</p></td>
+		<td>
+			<p>L<font size="1">0</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Pic0
+		</p></td>
+		<td>
+			<p>GDB0
+		</p></td>
+		<td>
+			<p>maxX
+		</p></td>
+		<td>
+			<p>ZV&#x1D45B;Start
+		</p></td>
+		<td>
+			<p>Str0
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">0A</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>minY
+		</p></td>
+		<td>
+			<p>Xmin
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">0B</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>maxY
+		</p></td>
+		<td>
+			<p>Xmax
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">0C</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>y&#772;
+		</p></td>
+		<td>
+			<p>Ymin
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">0D</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>∑y
+		</p></td>
+		<td>
+			<p>Ymax
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">0E</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>∑y<font size="1"><sup>2</sup></font>
+		</p></td>
+		<td>
+			<p>Tmin
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">0F</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Sy
+		</p></td>
+		<td>
+			<p>Tmax
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">10</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">1</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>&sigma;y
+		</p></td>
+		<td>
+			<p>𝜽min
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">11</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">2</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>∑xy
+		</p></td>
+		<td>
+			<p>𝜽max
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">12</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">3</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>r
+		</p></td>
+		<td>
+			<p>ZXmin
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">13</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">4</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Med
+		</p></td>
+		<td>
+			<p>ZXmax
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">14</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">5</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Q<font size="1">1</font>
+		</p></td>
+		<td>
+			<p>ZYmin
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">15</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">6</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Q<font size="1">3</font>
+		</p></td>
+		<td>
+			<p>ZYmax
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">16</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">7</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>a
+		</p></td>
+		<td>
+			<p>Z𝜽min
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">17</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">8</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>b
+		</p></td>
+		<td>
+			<p>Z𝜽max
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">18</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">9</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>c
+		</p></td>
+		<td>
+			<p>ZTmin
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">19</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">0</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>d
+		</p></td>
+		<td>
+			<p>ZTmax
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">1A</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>e
+		</p></td>
+		<td>
+			<p>TblMin
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">1B</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>x<font size="1">1</font>
+		</p></td>
+		<td>
+			<p>&#x1D45B;Min
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">1C</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>x<font size="1">2</font>
+		</p></td>
+		<td>
+			<p>Z&#x1D45B;Min
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">1D</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>x<font size="1">3</font>
+		</p></td>
+		<td>
+			<p>&#x1D45B;Max
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">1E</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>y<font size="1">1</font>
+		</p></td>
+		<td>
+			<p>Z&#x1D45B;Max
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">1F</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>y<font size="1">2</font>
+		</p></td>
+		<td>
+			<p>&#x1D45B;Start
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">20</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>X<font size="1">1T</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>y<font size="1">3</font>
+		</p></td>
+		<td>
+			<p>Z&#x1D45B;Start
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">21</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">1T</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>&#x1D45B;
+		</p></td>
+		<td>
+			<p>&#x1D759;Tbl
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">22</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>X<font size="1">2T</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>p
+		</p></td>
+		<td>
+			<p>Tstep
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">23</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">2T</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>z
+		</p></td>
+		<td>
+			<p>𝜽step
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">24</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>X<font size="1">3T</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>t
+		</p></td>
+		<td>
+			<p>ZTstep
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">25</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">3T</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>&#x1D712;<font size="1"><sup>2</sup></font>
+		</p></td>
+		<td>
+			<p>Z𝜽step
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">26</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>X<font size="1">4T</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>&#x1D405;
+		</p></td>
+		<td>
+			<p>&#x1D759;X
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">27</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">4T</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>df
+		</p></td>
+		<td>
+			<p>&#x1D759;Y
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">28</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>X<font size="1">5T</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>p̂
+		</p></td>
+		<td>
+			<p>XFact
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">29</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">5T</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>p̂<font size="1">1</font>
+		</p></td>
+		<td>
+			<p>YFact
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">2A</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>X<font size="1">6T</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>p̂<font size="1">2</font>
+		</p></td>
+		<td>
+			<p>TblInput
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">2B</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Y<font size="1">6T</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>x&#772;<font size="1">1</font>
+		</p></td>
+		<td>
+			<p><b>N</b>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">2C</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Sx<font size="1">1</font>
+		</p></td>
+		<td>
+			<p>I%
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">2D</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>n<font size="1">1</font>
+		</p></td>
+		<td>
+			<p>PV
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">2E</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>x&#772;<font size="1">2</font>
+		</p></td>
+		<td>
+			<p>PMT
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">2F</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Sx<font size="1">2</font>
+		</p></td>
+		<td>
+			<p>FV
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">20</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>n<font size="1">2</font>
+		</p></td>
+		<td>
+			<p>Xres
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">21</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>Sxp
+		</p></td>
+		<td>
+			<p>ZXres
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">22</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>lower
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">23</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>upper
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">24</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>s
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">25</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>r<font size="1"><sup>2</sup></font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">26</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>R<font size="1"><sup>2</sup></font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">27</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>df
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">28</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>SS
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">29</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>MS
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">2A</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>df
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">2B</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>SS
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">2C</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>MS
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">40</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>r<font size="1">1</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">41</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>r<font size="1">2</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">42</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>r<font size="1">3</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">43</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>r<font size="1">4</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">44</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>r<font size="1">5</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">45</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>r<font size="1">6</font>
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">80</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>u
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+	</tr>
+	<tr>
+		<th style="background:#dddddd">81</th>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td>
+			<p>v
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
+		</p></td>
+		<td style="background:#000000">
+			<p>&nbsp;
 		</p></td>
 	</tr>
 </tbody></table>
