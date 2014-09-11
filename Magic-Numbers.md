@@ -14,10 +14,10 @@
 `**TI83**`
 
 ## TI-83+/TI-84+
-`**TI83F*\1A\0A\00`
+`**TI83F*` + `0x1A 0x0A 0x00`
 
 ## TI-84+ CSE
-`**TI83F*\1A\0A\0F`
+`**TI83F*` + `0x1A 0x0A 0x0F`
 
 ## TI-85
 `**TI85**`
@@ -36,6 +36,6 @@
 
 
 ## TI-Nspire
-`*TIMLP0200`
-`*TIMLP0300`
+`*TIMLP0200`  
+`*TIMLP0300`  
 `*TIMLP0400`
