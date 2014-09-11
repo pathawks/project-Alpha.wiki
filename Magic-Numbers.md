@@ -48,4 +48,8 @@ necessarily reliable.
 ## TI-Nspire
 `*TIMLP0200`  
 `*TIMLP0300`  
-`*TIMLP0400`
+`*TIMLP0400`  
+`*TIMLP0500`  
+`*TIMLP0600`  
+
+Is there any rhyme or reason to these numbers? I am very curious.
