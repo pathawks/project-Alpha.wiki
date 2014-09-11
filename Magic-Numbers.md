@@ -28,7 +28,7 @@
 ## TI-89
 `**TI89**`
 
-Sometimes, TI-89 files will have the **TI-92+** header, so this is not
+Sometimes, **TI-89** files will have the **TI-92+** header, so this is not
 necessarily reliable.
 
 ## TI-92
@@ -37,7 +37,7 @@ necessarily reliable.
 ## TI-92+ / Voyage 200
 `**TI92P*`
 
-Sometimes, TI-89 files will have the **TI-92+** header, so this is not
+Sometimes, **TI-89** files will have the **TI-92+** header, so this is not
 necessarily reliable.
 
 
