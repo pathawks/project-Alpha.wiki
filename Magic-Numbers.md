@@ -4,8 +4,12 @@
 ## TI-80
 `**TI80**`
 
+This calculator had no link port, I am doubtful such files exist.
+
 ## TI-81
 `**TI81**`
+
+This calculator had no link port, I am doubtful such files exist.
 
 ## TI-82
 `**TI82**`
