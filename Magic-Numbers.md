@@ -46,6 +46,7 @@ necessarily reliable.
 
 
 ## TI-Nspire
+`*TIMLP0120`  
 `*TIMLP0200`  
 `*TIMLP0300`  
 `*TIMLP0400`  
@@ -53,3 +54,6 @@ necessarily reliable.
 `*TIMLP0600`  
 
 Is there any rhyme or reason to these numbers? I am very curious.
+TNS files are
+[very different](http://hackspire.unsads.com/wiki/index.php/TNS_File_Format)
+from other TI files.
