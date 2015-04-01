@@ -13,8 +13,12 @@
 ## TI-84+
 `**TI83F*` + `0x1A 0x0A 0x0A`
 
-## TI-84+ CSE
+## TI-84+ CSE / TI-84+ CE / TI-83 Premium CE
 `**TI83F*` + `0x1A 0x0A 0x0F`
+
+There is no way to distinguish between them, so far as I can tell.
+This is unfortunate, as the `Asm84CEPrgm` token on the **84+CE** becomes
+`Asm83CEPrgm` on the **83CE**
 
 ## TI-85
 `**TI85**` + `0x1A 0x0C 0x0A`
